@@ -4,19 +4,28 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>BMI Calculator</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" href="data:,">
 </head>
 <body>
   <main>
-    <h1>BMI Calculator</h1>
+    <h1>
+      <svg width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true">
+        <rect x="3" y="3" width="26" height="26" rx="7"/>
+        <path d="M9 12a10 10 0 0 1 14 0m-7 5 3-5"/>
+      </svg>
+      BMI Calculator
+    </h1>
     <form method="post" action="/calculate-bmi">
       <label for="weight">Weight (kg)</label>
-      <input name="weight" id="weight" inputmode="decimal" placeholder="e.g. 70" required>
+      <input name="weight" id="weight" value="{weight}" inputmode="decimal" placeholder="e.g. 70" required>
 
       <label for="height">Height (m)</label>
-      <input name="height" id="height" inputmode="decimal" placeholder="e.g. 1.75" required>
+      <input name="height" id="height" value="{height}" inputmode="decimal" placeholder="e.g. 1.75" required>
 
       <button type="submit">Calculate BMI</button>
     </form>
+    {result}
   </main>
 </body>
 </html>
